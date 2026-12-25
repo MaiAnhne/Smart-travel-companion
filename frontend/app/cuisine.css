@@ -1,0 +1,70 @@
+.stamp-editor{padding:20px;border-radius:20px;width:min(410px,90vw);border:1px solid var(--border);background:var(--surface);color:inherit}
+.stamp-editor::backdrop{background:#031e1cb8;backdrop-filter:blur(4px)}
+.stamp-editor img{width:100%;height:135px;object-fit:cover;border-radius:12px}
+.stamp-editor form{margin:0}
+.journey .taste{--warm:#ffce8e;--ink:#173e34;--cream:#fff6df;background:radial-gradient(ellipse at top right,#2f6351,transparent 55%),#10372f;padding:clamp(42px,5vw,88px) 5vw}
+.taste-head,.meal-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.taste-head{margin:10px 0 26px}
+.taste .taste-head h2{margin:0;font-size:clamp(36px,5vw,84px)}
+.taste-head button,.meal-actions button{padding:13px 19px;border-radius:32px;font-size:14px;font-weight:600;background:var(--warm);color:var(--ink)}
+.taste-head button:hover,.meal-actions button:hover{background:#ffb663;color:#172f28}
+.taste .cities{border:0;padding:4px 0;gap:12px}
+.taste .cities :is(select,input){border-radius:12px;padding:13px 16px}
+.taste .menu-spread{gap:28px;grid-template-columns:minmax(0,1.65fr) minmax(325px,1fr);align-items:stretch;margin-top:18px}
+.taste .dish-feature{position:relative;isolation:isolate;display:flex;align-items:end;overflow:hidden;border-radius:26px;min-height:470px;background:radial-gradient(circle at 85% 5%,#a0552a,transparent 70%),#512b20;scroll-margin-top:14px}
+.taste .dish-feature figure{position:absolute;inset:0;margin:0}
+.taste .dish-feature .dish-copy{position:relative;pointer-events:none}
+.taste .dish-copy :is(button,p,h3,small){pointer-events:auto}
+.taste .dish-feature figure:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0001 5%,#08191022 25%,#091b16ed 88%)}
+.taste .dish-photo{height:100%;width:100%;object-fit:cover}
+.taste .dish-feature figcaption{position:absolute;top:12px;left:14px;right:14px;z-index:1;text-align:left;color:white;font-size:11px}
+.taste figcaption a{background:#0a1b15ba;border-radius:10px;padding:6px 10px;display:inline-block}
+.taste .dish-copy{width:100%;padding:clamp(22px,3vw,48px);color:white;text-shadow:0 2px 8px #0005}
+.taste .dish-copy small{color:#ffda98}
+.taste .dish-copy h3{font-size:clamp(34px,3.8vw,64px);margin:8px 0}
+.taste .dish-title button{background:#14292288}
+.taste .dish-copy p{line-height:1.55;margin:8px 0}
+.taste .dish-action{background:var(--cream);color:var(--ink);text-shadow:none}
+.day-menu{padding:clamp(22px,2.3vw,40px);background:var(--cream);color:var(--ink);border-radius:26px;min-width:0}
+.day-menu small{color:#97532f}
+.taste .day-menu h3{font-size:clamp(28px,2.5vw,44px);margin:8px 0 22px}
+.day-menu label{display:flex;gap:14px;align-items:center;border-top:1px dashed #24463b40;padding:12px 0}
+.day-menu label :is(img,i){width:55px;height:55px;object-fit:cover;border-radius:50%;background:#eeddc2;display:grid;place-items:center;color:#945531;font:italic 24px var(--serif)}
+.day-menu label span{flex:1;min-width:0;color:#96532b;font-size:13px}
+.day-menu label select{display:block;width:100%;background:transparent;border:0;color:var(--ink);font:600 16px/1.5 "Be Vietnam Pro",sans-serif;margin-top:4px;cursor:pointer;text-overflow:ellipsis}
+.meal-actions{border-top:1px dashed #24463b40;justify-content:start;padding-top:18px;gap:6px}
+.meal-actions button{background:var(--ink);color:white;font-size:13px;padding:12px 15px}
+.meal-actions button+button{border:1px solid #24463b40;background:transparent;color:var(--ink)}
+.day-menu p{margin:14px 0 0;color:#675747;white-space:pre-line;font-size:12px}
+.taste .dish-index{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin:12px 0 0}
+.taste :is(.dish-nav,.menu-pages){grid-column:1/-1;border:0;padding:0}
+.taste .dish-nav span:first-child{font:normal clamp(21px,2.2vw,38px) var(--serif)}
+.taste .dish-index .dish-row{display:block;padding:0 0 14px;border:0;border-radius:16px;overflow:hidden;background:#ffffff0b;position:relative;height:100%;align-content:start}
+.taste .dish-row :is(img,i){width:100%;height:auto;aspect-ratio:1.55;border-radius:0;object-fit:cover;outline:0;font-size:36px}
+.taste .dish-row span{display:block;font-size:clamp(17px,1.5vw,25px);padding:14px 12px 0}
+.taste .dish-row svg{display:none}
+.taste .dish-row:is(:hover,[aria-pressed=true]){box-shadow:0 0 0 2px var(--warm);background:#ffffff16}
+.taste .dish-row[aria-pressed=true]:after{content:"Đang xem";position:absolute;top:8px;left:8px;background:var(--warm);color:var(--ink);padding:4px 9px;border-radius:24px;font-size:11px;font-weight:600}
+.night .day-menu{background:#19352f;--ink:#fff4d8}
+.night .day-menu :is(label span,small,p){color:#ffda98}
+.night .day-menu select option{background:#19352f}
+.night .day-menu :is(label,.meal-actions){border-color:#ffffff44}
+.night .meal-actions button{background:#ffda98;color:#16382c}
+@media(max-width:920px){
+ .taste .menu-spread{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+ .taste .dish-feature{min-height:420px}
+ .taste .dish-index{gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:620px){
+ .taste .dish-index{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .taste .dish-nav{gap:6px;font-size:12px}
+ .taste .dish-nav button{width:34px;height:34px;flex-shrink:0}
+ .taste .dish-copy{padding:110px 18px 22px}
+ .taste .dish-copy h3{font-size:31px}
+ .taste .dish-copy p{font-size:14px}
+ .taste .cities{gap:8px}
+ .taste .cities select{padding:8px}
+ .taste .dish-feature figure:after{background:linear-gradient(transparent,#091b16e8 70%)}
+ .taste .dish-title button{width:40px;height:40px}
+ .meal-actions button{padding:11px 12px}
+}
