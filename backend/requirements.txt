@@ -1,8 +1,0 @@
-bcrypt==5.0.0
-fastapi==0.124.0
-pydantic==2.12.5
-PyJWT==2.15.1
-starlette==0.50.0
-uvicorn==0.38.0
-mongomock==4.3.0
-langchain-openai==1.1.0
