@@ -1,0 +1,16 @@
+services:
+  backend:
+    image: smart-travel-companion-backend:dev
+    build:
+      dockerfile: Dockerfile.dev
+    volumes:
+      - ./backend/app:/srv/app:ro
+
+  frontend:
+    image: smart-travel-companion-frontend:dev
+    build:
+      dockerfile: frontend/Dockerfile.dev
+    volumes:
+      - ./frontend/app:/app/app:ro
+      - ./frontend/next.config.mjs:/app/next.config.mjs:ro
+      - ./backend/app/web:/app/dashboard-web:ro

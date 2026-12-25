@@ -1,0 +1,19 @@
+FROM node:24-bookworm-slim AS build
+WORKDIR /app
+ENV NEXT_TELEMETRY_DISABLED=1 \
+    BACKEND_ORIGIN=http://backend:8000
+COPY frontend/package*.json ./
+RUN if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
+COPY frontend/next.config.mjs ./
+COPY frontend/app ./app
+COPY backend/app/web ./dashboard-web
+RUN npm run build
+
+FROM node:24-bookworm-slim
+WORKDIR /app
+ENV NEXT_TELEMETRY_DISABLED=1 \
+    NODE_ENV=production
+COPY --from=build --chown=node:node /app /app
+USER node
+EXPOSE 3000
+CMD ["npm", "start", "--", "--hostname", "0.0.0.0"]

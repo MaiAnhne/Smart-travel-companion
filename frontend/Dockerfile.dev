@@ -1,0 +1,16 @@
+FROM node:24-bookworm-slim
+WORKDIR /app
+ENV NEXT_TELEMETRY_DISABLED=1 \
+    BACKEND_ORIGIN=http://backend:8000
+
+COPY frontend/package*.json ./
+RUN if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
+RUN chown node:node /app
+
+ENV NODE_ENV=development \
+    SMART_TRAVEL_DOCKER_DEV=1 \
+    WATCHPACK_POLLING=750
+
+USER node
+EXPOSE 3000
+CMD ["node", "node_modules/next/dist/bin/next", "dev", "--webpack", "--hostname", "0.0.0.0"]
