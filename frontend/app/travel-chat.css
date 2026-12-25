@@ -1,0 +1,33 @@
+.chat-launch,.travel-chat{font:14px/1.55 "Be Vietnam Pro",sans-serif;color:#143f37}
+.chat-launch{position:fixed;z-index:5;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:8px;background:#143f37;color:#ffe6bc;border:1px solid #ffe6bc99;border-radius:36px;padding:13px 19px;box-shadow:0 6px 25px #09221c40;cursor:pointer;font-weight:600}
+.chat-launch:hover{background:#21584c}
+.travel-chat{position:fixed;inset:auto 18px 18px auto;margin:0;width:min(430px,94vw);height:min(650px,90dvh);max-height:none;max-width:none;padding:0;border:0;border-radius:24px;background:#faf7ef;box-shadow:0 16px 64px #061f1940;overflow:hidden}
+.travel-chat::backdrop{background:#001a172b}
+.chat-panel{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto}
+.chat-panel header,.chat-panel form,.chat-links,.chat-prompts{display:flex;align-items:center;gap:8px}
+.chat-panel header{padding:14px 18px;background:#143f37;color:#ffe6bc}
+.chat-panel h2{font:22px Lora,serif;flex:1;margin:0;color:#fffaf0}
+.chat-panel button{cursor:pointer;background:none;border:none;color:inherit;font:inherit;padding:6px}
+.chat-panel button:disabled{opacity:.55;cursor:default}
+.chat-panel header button:last-child{font-size:26px;line-height:1}
+.chat-log{overflow-y:auto;overscroll-behavior:contain;padding:16px 18px}
+.chat-log p{white-space:pre-wrap;overflow-wrap:anywhere;background:white;width:fit-content;max-width:95%;padding:13px 16px;border-radius:18px 18px 18px 3px;margin:6px 0}
+.chat-log .chat-question{margin:20px 0 12px auto;background:#1f584c;color:white;border-radius:18px 18px 3px}
+.chat-log small{color:#54675e}
+.chat-sources{margin:10px 0;color:#1f584c;font-size:14px}
+.chat-sources summary{cursor:pointer;font-weight:600}
+.chat-sources a{display:block;margin:8px 0}
+.chat-links,.chat-prompts{flex-wrap:wrap;gap:6px;margin-top:10px}
+.chat-links button,.chat-prompts button{font-size:12px;padding:9px 11px;background:#e6eee7;border-radius:18px}
+.chat-prompts{padding:8px 16px;margin:0}
+.chat-prompts button{background:transparent;border:1px solid #143f3738}
+.chat-links button:hover,.chat-prompts button:hover{background:#ffe6bc}
+.chat-panel form{background:white;border:1px solid #143f3733;border-radius:35px;margin:6px 16px 16px;padding:6px 6px 6px 18px}
+.chat-panel form input{font:inherit;font-size:16px;flex:1;min-width:0;background:none;border:0;color:inherit}
+.chat-panel form button{background:#143f37;color:white;border-radius:50%;width:44px;height:44px;font-size:21px}
+@media(max-width:640px){
+ .chat-launch{right:12px;bottom:14px;padding:13px}
+ .chat-launch span{display:none}
+ .travel-chat{inset:auto 0 0;width:100%;height:88dvh;border-radius:20px 20px 0 0;padding-bottom:env(safe-area-inset-bottom)}
+ .chat-panel h2{font-size:19px}
+}

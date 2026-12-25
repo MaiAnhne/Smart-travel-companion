@@ -1,0 +1,32 @@
+.discover .intro.destination-cover{min-height:0;grid-template-columns:46% 54%}
+.destination-cover>img{max-height:74svh;min-height:100%;object-fit:cover}
+.destination-cover>div{padding:clamp(24px,3.5vw,54px)}
+.destination-cover h2{margin:12px 0 20px;line-height:1.1}
+.destination-cover p{text-wrap:pretty;font-size:clamp(15px,1.15vw,18px)}
+.visit-summary{display:flex;flex-wrap:wrap;gap:16px 30px;margin-top:24px;padding-top:20px;border-top:1px solid #90886755;font-size:12px}
+.visit-summary b{display:block;font:normal 23px Lora,Georgia,serif;margin-bottom:5px}
+.visit-guide{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);padding:clamp(22px,4vw,60px);border-bottom:1px solid var(--line);--ochre:#965225}
+.visit-guide aside{align-self:start;border-radius:20px;background:#edeede;padding:clamp(18px,2.5vw,32px)}
+.visit-guide h3{font:normal clamp(24px,2.2vw,32px)/1.25 Lora,Georgia,serif;margin:26px 0 16px;color:inherit;letter-spacing:-.035em}
+.visit-guide h3:first-child{margin-top:0}
+.visit-guide p{line-height:1.7;color:var(--muted);margin:5px 0 12px}
+.visit-guide a{display:inline-block;margin-top:16px;color:var(--ochre);text-underline-offset:4px}
+.visit-stop{display:flex;gap:18px;padding:15px 0 4px;border-top:1px solid var(--line)}
+.visit-stop>span{font:italic 23px Lora,Georgia,serif;color:var(--ochre)}
+.visit-stop strong{font-size:17px;font-weight:600}
+.visit-guide details{border-top:1px solid #8c917f55}
+.visit-guide summary{cursor:pointer;padding:12px 0;font-weight:600}
+.visit-guide summary::marker{color:var(--ochre)}
+.visit-cost{margin-top:24px;padding-top:24px;border-top:1px solid #8c917f55}
+.visit-cost>div{display:flex;gap:12px;justify-content:space-between;padding:6px 0;font-size:14px}
+.visit-cost b{white-space:nowrap}
+.visit-cost p{font-size:13px;margin:12px 0 0}
+.night .visit-guide{--ochre:#ffd29d}
+.night .visit-guide aside{background:#19352f}
+@media(max-width:850px){
+ .discover .intro.destination-cover,.visit-guide{display:block}
+ .destination-cover>img{display:block;min-height:0;height:30svh}
+ .visit-guide aside{margin-top:28px}
+ .visit-summary{gap:14px;justify-content:space-between}
+ .visit-summary b{font-size:19px}
+}
