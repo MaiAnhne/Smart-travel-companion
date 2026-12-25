@@ -1,0 +1,13 @@
+*
+!Dockerfile.dev
+!Dockerfile.prod
+!backend/
+backend/*
+!backend/requirements.txt
+!backend/requirements-stack.txt
+!backend/app/
+!backend/app/**
+**/__pycache__/
+**/*.py[cod]
+**/.env
+**/.env.*
